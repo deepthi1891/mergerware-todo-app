@@ -1,0 +1,39 @@
+<body>
+  {{> mainContainer}}
+</body>
+
+<template name="mainContainer">
+  <div class="container">
+    <h1>Todo List</h1>
+
+    <form class="new-task">
+      <input
+        type="text"
+        name="text"
+        placeholder="Enter a task"
+      />
+
+      <select name="category">
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+        <option value="Urgent">Urgent</option>
+      </select>
+
+      <button type="submit">
+        Add Task
+      </button>
+    </form>
+
+    <ul>
+      {{#each tasks}}
+        <li data-id="{{_id}}">
+          {{text}} - {{category}}
+
+          <button class="delete">
+            Delete
+          </button>
+        </li>
+      {{/each}}
+    </ul>
+  </div>
+</template>
