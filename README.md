@@ -22,3 +22,4 @@ A Todo application built using Meteor.js and Blaze.
 npm install
 meteor run
 ```
+# mergerware-todo-app
